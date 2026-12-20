@@ -35,23 +35,40 @@ body {
 }
 
 .about-us {
+    gap: 0.25rem;
     display: flex;
+    margin-left: -8px;
     margin-right: -8px;
 }
 
-.about-us .about-us-left {
+.about-us .about-us-right {
     flex: 1 1 0;
     min-width: 0;
+    margin-left: 8px;
 }
 
 .about-us .about-us-image {
-    flex: 0 1 65%;
+    flex: 0 1 100%;
     min-width: 0;
-    max-width: 650px;
+    max-width: 550px;
 }
 
 .about-us .about-us-image img {
-    max-width: 650px;
+    max-width: 550px;
     height: auto;
     width: 100%;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .about-us {
+        flex-direction: column;
+    }
+
+    .about-us .about-us-image {
+    max-width: 800px;
+    }
+
+    .about-us .about-us-image img {
+    max-width: 800px;
+    }
 }
