@@ -35,28 +35,44 @@ body {
 }
 
 .about-us {
+    margin-top: 35px;
     gap: 0.25rem;
     display: flex;
-    margin-left: -8px;
-    margin-right: -8px;
+    color:#430050;
 }
 
 .about-us .about-us-right {
+    margin-top: 50px;
     flex: 1 1 0;
     min-width: 0;
-    margin-left: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-us .about-us-right .about-us-info {
+    max-width: 360px;
+}
+
+.about-us .about-us-right .about-us-title {
+    font-weight: bolder;
+    font-size: 1.25rem;
+    margin-bottom: 100px;
 }
 
 .about-us .about-us-image {
     flex: 0 1 100%;
     min-width: 0;
     max-width: 550px;
+    margin-left: 8px;
 }
 
 .about-us .about-us-image img {
     max-width: 550px;
     height: auto;
     width: 100%;
+    border-radius: 10px;
 }
 
 @media (min-width: 0px) and (max-width: 800px) {
@@ -70,5 +86,17 @@ body {
 
     .about-us .about-us-image img {
     max-width: 800px;
+    }
+
+    .about-us .about-us-image {
+    margin-left: 0px;
+    }
+
+    .about-us .about-us-right .about-us-title {
+    margin-bottom: 25px;
+    }
+
+    .about-us .about-us-right {
+    margin-top: 15px;
     }
 }
