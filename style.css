@@ -104,5 +104,15 @@ body {
 
 .occasion {
     background-color:#E0C0C9;
-    
+    display: flex;
+    flex-direction: column;
+
+}
+
+.occasion .occasion-top {
+    display: flex;
+}
+
+.occasion .occasion-bottom {
+    display: flex;
 }
