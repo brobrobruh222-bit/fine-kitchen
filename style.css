@@ -109,10 +109,16 @@ body {
 
 }
 
+.occasion .occasion-title {
+    align-self: center;
+}
+
 .occasion .occasion-top {
     display: flex;
+    justify-content:space-around;
 }
 
 .occasion .occasion-bottom {
     display: flex;
+    justify-content:space-around;
 }
