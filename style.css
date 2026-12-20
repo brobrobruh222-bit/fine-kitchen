@@ -6,19 +6,52 @@ body {
 .top {
     display: flex;
     margin-left: -8px;
+    margin-right: -8px;
     justify-content: space-between;
     background-color: #430050;
-    color: #FDC055
+    color: #FDC055;
+    gap: 1rem;
 }
 
 .top .logo img {
+    display: flex;
+    min-height:20px;
     max-height: 60px;
+    min-width: 80px;
     max-width: 100%;
+    align-items: center;
 }
 
 .top .information {
+    white-space: nowrap;
     display: flex;
-    gap: 150px;
+    gap: clamp(1rem, 10vw, 9.375rem);
     align-items: center;
-    margin-right: 150px;
+    margin-right: clamp(1rem, 10vw, 9.375rem);
+}
+
+.visit, .top-menu, .order {
+    font-size: clamp(1rem, 2vw, 1rem);
+}
+
+.about-us {
+    display: flex;
+    margin-right: -8px;
+}
+
+.about-us .about-us-left {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.about-us .about-us-image {
+    flex: 0 1 65%;
+    min-width: 0;
+    max-width: 650px;
+}
+
+.about-us .about-us-image img {
+    max-width: 650px;
+    height: auto;
+    width: 100%;
 }
