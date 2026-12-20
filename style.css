@@ -57,7 +57,7 @@ body {
 
 .about-us .about-us-right .about-us-title {
     font-weight: bolder;
-    font-size: 1.25rem;
+    font-size: 2rem;
     margin-bottom: 100px;
 }
 
@@ -94,9 +94,15 @@ body {
 
     .about-us .about-us-right .about-us-title {
     margin-bottom: 25px;
+    font-size: 1.25rem;
     }
 
     .about-us .about-us-right {
     margin-top: 15px;
     }
+}
+
+.occasion {
+    background-color:#E0C0C9;
+    
 }
