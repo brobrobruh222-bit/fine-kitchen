@@ -34,3 +34,57 @@ body {
 .visit, .top-menu, .order {
     font-size: clamp(1rem, 2vw, 1rem);
 }
+
+.appetizers {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.appetizers-title {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.appetizers-row-one, .appetizers-row-two, .appetizers-row-three, .appetizers-row-four, .appetizers-row-five {
+    display: flex;
+    justify-content: space-around;
+}
+
+.az1, .az2, .az3, .az4, .az5, .az6, .az7, .az8, .az9, .az10 {
+    background-color: rgb(231, 231, 231);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.az1-left, .az2-left, .az3-left, .az4-left, .az5-left, .az6-left, .az7-left, .az8-left, .az9-left, .az10-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.az1-right, .az2-right, .az3-right, .az4-right, .az5-right, .az6-right, .az7-right, .az8-right, .az9-right, .az10-right {
+    white-space: nowrap;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .appetizers-row-one, .appetizers-row-two, .appetizers-row-three, .appetizers-row-four, .appetizers-row-five {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .az1, .az2, .az3, .az4, .az5, .az6, .az7, .az8, .az9, .az10 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
