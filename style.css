@@ -1,12 +1,12 @@
 body {
     background-color: #FFF2F2;
-    margin-top:0;
+    margin-top: 0rem;
 }
 
 .top {
     display: flex;
-    margin-left: -8px;
-    margin-right: -8px;
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
     justify-content: space-between;
     background-color: #430050;
     color: #FDC055;
@@ -35,14 +35,14 @@ body {
 }
 
 .about-us {
-    margin-top: 35px;
+    margin-top: 2.1875rem;
     gap: 0.25rem;
     display: flex;
     color:#430050;
 }
 
 .about-us .about-us-right {
-    margin-top: 50px;
+    margin-top: 3.125rem;
     flex: 1 1 0;
     min-width: 0;
     display: flex;
@@ -58,14 +58,14 @@ body {
 .about-us .about-us-right .about-us-title {
     font-weight: bolder;
     font-size: 2rem;
-    margin-bottom: 100px;
+    margin-bottom: 6.25rem;
 }
 
 .about-us .about-us-image {
     flex: 0 1 100%;
     min-width: 0;
     max-width: 550px;
-    margin-left: 8px;
+    margin-left: 0.5rem;
 }
 
 .about-us .about-us-image img {
@@ -89,16 +89,17 @@ body {
     }
 
     .about-us .about-us-image {
-    margin-left: 0px;
+    margin-left: 0rem;
     }
 
     .about-us .about-us-right .about-us-title {
-    margin-bottom: 25px;
+    margin-bottom: 1.5625rem;
     font-size: 1.25rem;
     }
 
     .about-us .about-us-right {
-    margin-top: 15px;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
     }
 }
 
@@ -107,7 +108,8 @@ body {
     display: flex;
     flex-direction: column;
     text-align: center;
-
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
 }
 
 .occasion .occasion-title {
@@ -137,6 +139,24 @@ body {
     border-radius: 10px;
 }
 
+.occasion-bottom-left-image img {
+    margin-top: 0.5rem;
+}
+
+.occasion-top-right-image img {
+    margin-top: -0.5rem;
+}
+
 @media (min-width: 0px) and (max-width: 800px) {
-    
+    .occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
+    max-width: 800px;
+    }
+
+    .occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
+    max-width: 800px;
+    }
+
+    .occasion-top, .occasion-bottom {
+        flex-direction: column;
+    }
 }
