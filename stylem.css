@@ -39,6 +39,7 @@ body {
     margin-top: 2rem;
     display: flex;
     flex-direction: column;
+    color:#430050;
 }
 
 .appetizers-title {
@@ -78,6 +79,8 @@ body {
 
 .az1-right, .az2-right, .az3-right, .az4-right, .az5-right, .az6-right, .az7-right, .az8-right, .az9-right, .az10-right {
     white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
 }
 
 @media (min-width: 0px) and (max-width: 800px) {
@@ -87,6 +90,66 @@ body {
     }
 
     .az1, .az2, .az3, .az4, .az5, .az6, .az7, .az8, .az9, .az10 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
+
+.salads {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.salads-title {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.salads-row-one, .salads-row-two, .salads-row-three, .salads-row-four {
+    display: flex;
+    justify-content: space-around;
+}
+
+.sa1, .sa2, .sa3, .sa4, .sa5, .sa6, .sa7, .sa8 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.sa1-left, .sa2-left, .sa3-left, .sa4-left, .sa5-left, .sa6-left, .sa7-left, .sa8-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.sa1-right, .sa2-right, .sa3-right, .sa4-right, .sa5-right, .sa6-right, .sa7-right, .sa8-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .salads-row-one, .salads-row-two, .salads-row-three, .salads-row-four {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .sa1, .sa2, .sa3, .sa4, .sa5, .sa6, .sa7, .sa8 {
     max-width: 800px;
     width: 95%;
     }
