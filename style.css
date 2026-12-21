@@ -168,5 +168,13 @@ body {
 }
 
 .view-menu .view-menu-title {
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
+    margin-top: 0.5rem;
+}
+
+.view-menu .view-menu-button button {
+    padding-left: 5rem;
+    padding-right: 5rem;
+    padding-top: 1.85rem;
+    padding-bottom: 1.85rem;
 }
