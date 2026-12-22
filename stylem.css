@@ -476,3 +476,218 @@ body {
         display: none;
     }
 }
+
+.eggs {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.eggs-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.eggs-title-subtext {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.eggs-row-one, .eggs-row-two, .eggs-row-three, .eggs-row-four, .eggs-row-five {
+    display: flex;
+    justify-content: space-around;
+}
+
+.eb1, .eb2, .eb3, .eb4, .eb5, .eb6, .eb7, .eb8, .eb9, .eb10 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.eb10 {
+    visibility: hidden;
+}
+
+.eb1-left, .eb2-left, .eb3-left, .eb4-left, .eb5-left, .eb6-left, .eb7-left, .eb8-left, .eb9-left, .eb10-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.eb1-right, .eb2-right, .eb3-right, .eb4-right, .eb5-right, .eb6-right, .eb7-right, .eb8-right, .eb9-right, .eb10-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .eggs-row-one, .eggs-row-two, .eggs-row-three, .eggs-row-four, .eggs-row-five {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .eb1, .eb2, .eb3, .eb4, .eb5, .eb6, .eb7, .eb8, .eb9, .eb10 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .eb10 {
+        display: none;
+    }
+}
+
+.omelettes {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.omelettes-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.omelettes-title-subtext {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.omelettes-row-one, .omelettes-row-two, .omelettes-row-three, .omelettes-row-four, .omelettes-row-five, .omelettes-row-six, .omelettes-row-seven, .omelettes-row-eight {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ol1, .ol2, .ol3, .ol4, .ol5, .ol6, .ol7, .ol8, .ol9, .ol10, .ol11, .ol12, .ol13, .ol14, .ol15, .ol16 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.ol1-left, .ol2-left, .ol3-left, .ol4-left, .ol5-left, .ol6-left, .ol7-left, .ol8-left, .ol9-left, .ol10-left, .ol11-left, .ol12-left, .ol13-left, .ol14-left, .ol15-left, .ol16-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.ol1-right, .ol2-right, .ol3-right, .ol4-right, .ol5-right, .ol6-right, .ol7-right, .ol8-right, .ol9-right, .ol10-right, .ol11-right, .ol12-right, .ol13-right, .ol14-right, .ol15-right, .ol16-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.ol16 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .omelettes-row-one, .omelettes-row-two, .omelettes-row-three, .omelettes-row-four, .omelettes-row-five, .omelettes-row-six, .omelettes-row-seven, .omelettes-row-eight {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .ol1, .ol2, .ol3, .ol4, .ol5, .ol6, .ol7, .ol8, .ol9, .ol10, .ol11, .ol12, .ol13, .ol14, .ol15, .ol16 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .ol16 {
+        display: none;
+    }
+}
+
+.pancakes {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.pancakes-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.pancakes-title-subtext {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.pancakes-row-one, .pancakes-row-two, .pancakes-row-three, .pancakes-row-four, .pancakes-row-five, .pancakes-row-six, .pancakes-row-seven, .pancakes-row-eight, .pancakes-row-nine, .pancakes-row-ten, .pancakes-row-eleven, .pancakes-row-twelve {
+    display: flex;
+    justify-content: space-around;
+}
+
+.pc1, .pc2, .pc3, .pc4, .pc5, .pc6, .pc7, .pc8, .pc9, .pc10, .pc11, .pc12, .pc13, .pc14, .pc15, .pc16, .pc17, .pc18, .pc19, .pc20, .pc21, .pc22, .pc23, .pc24 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.pc1-left, .pc2-left, .pc3-left, .pc4-left, .pc5-left, .pc6-left, .pc7-left, .pc8-left, .pc9-left, .pc10-left, .pc11-left, .pc12-left, .pc13-left, .pc14-left, .pc15-left, .pc16-left, .pc17-left, .pc18-left, .pc19-left, .pc20-left, .pc21-left, .pc22-left, .pc23-left, .pc24-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.pc1-right, .pc2-right, .pc3-right, .pc4-right, .pc5-right, .pc6-right, .pc7-right, .pc8-right, .pc9-right, .pc10-right, .pc11-right, .pc12-right, .pc13-right, .pc14-right, .pc15-right, .pc16-right, .pc17-right, .pc18-right, .pc19-right, .pc20-right, .pc21-right, .pc22-right, .pc23-right, .pc24-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.pc24 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .pancakes-row-one, .pancakes-row-two, .pancakes-row-three, .pancakes-row-four, .pancakes-row-five, .pancakes-row-six, .pancakes-row-seven, .pancakes-row-eight, .pancakes-row-nine, .pancakes-row-ten, .pancakes-row-eleven, .pancakes-row-twelve {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .pc1, .pc2, .pc3, .pc4, .pc5, .pc6, .pc7, .pc8, .pc9, .pc10, .pc11, .pc12, .pc13, .pc14, .pc15, .pc16, .pc17, .pc18, .pc19, .pc20, .pc21, .pc22, .pc23, .pc24 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .pc24 {
+        display: none;
+    }
+}
