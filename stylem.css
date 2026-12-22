@@ -35,14 +35,14 @@ body {
     font-size: clamp(1rem, 2vw, 1rem);
 }
 
-.appetizers {
+.appetizers, .salads, .sandwiches, .wraps, .burgers, .poutines, .bagels, .eggs, .omelettes, .pancakes, .frenches, .lunches, .breakfasts, .kids, .sides, .hots, .colds, .fruits, .sparklings {
     margin-top: 2rem;
     display: flex;
     flex-direction: column;
     color:#430050;
 }
 
-.appetizers-title {
+.appetizers-title, .salads-title, .sandwiches-title, .wraps-title, .poutines-title, .frenches-title, .kids-title, .sides-title, .hots-title, .colds-title, .fruits-title, .sparklings-title {
     text-align: center;
     margin-bottom: 1rem;
     font-size: 2rem;
@@ -95,20 +95,6 @@ body {
     }
 }
 
-.salads {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
-.salads-title {
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 2rem;
-    font-weight: bolder;
-}
-
 .salads-row-one, .salads-row-two, .salads-row-three, .salads-row-four {
     display: flex;
     justify-content: space-around;
@@ -153,20 +139,6 @@ body {
     max-width: 800px;
     width: 95%;
     }
-}
-
-.sandwiches {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
-.sandwiches-title {
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 2rem;
-    font-weight: bolder;
 }
 
 .sandwiches-row-one, .sandwiches-row-two, .sandwiches-row-three, .sandwiches-row-four, .sandwiches-row-five, .sandwiches-row-six, .sandwiches-row-seven {
@@ -222,20 +194,6 @@ body {
     }
 }
 
-.wraps {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
-.wraps-title {
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 2rem;
-    font-weight: bolder;
-}
-
 .wraps-row-one, .wraps-row-two {
     display: flex;
     justify-content: space-around;
@@ -280,13 +238,6 @@ body {
     max-width: 800px;
     width: 95%;
     }
-}
-
-.burgers {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
 }
 
 .burgers-title {
@@ -346,20 +297,6 @@ body {
     }
 }
 
-.poutines {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
-.poutines-title {
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 2rem;
-    font-weight: bolder;
-}
-
 .poutines-row-one, .poutines-row-two, .poutines-row-three {
     display: flex;
     justify-content: space-around;
@@ -404,13 +341,6 @@ body {
     max-width: 800px;
     width: 95%;
     }
-}
-
-.bagels {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
 }
 
 .bagels-title {
@@ -477,13 +407,6 @@ body {
     }
 }
 
-.eggs {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
 .eggs-title {
     text-align: center;
     font-size: 2rem;
@@ -546,13 +469,6 @@ body {
     .eb10 {
         display: none;
     }
-}
-
-.omelettes {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
 }
 
 .omelettes-title {
@@ -620,13 +536,6 @@ body {
     }
 }
 
-.pancakes {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
 .pancakes-title {
     text-align: center;
     font-size: 2rem;
@@ -692,20 +601,6 @@ body {
     }
 }
 
-.frenches {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
-}
-
-.frenches-title {
-    text-align: center;
-    margin-bottom: 1rem;
-    font-size: 2rem;
-    font-weight: bolder;
-}
-
 .frenches-row-one, .frenches-row-two {
     display: flex;
     justify-content: space-around;
@@ -750,13 +645,6 @@ body {
     max-width: 800px;
     width: 95%;
     }
-}
-
-.lunches {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
 }
 
 .lunches-title {
@@ -814,13 +702,6 @@ body {
     max-width: 800px;
     width: 95%;
     }
-}
-
-.breakfasts {
-    margin-top: 2rem;
-    display: flex;
-    flex-direction: column;
-    color:#430050;
 }
 
 .breakfasts-title {
@@ -889,3 +770,310 @@ body {
     }
 }
 
+.kids-row-one, .kids-row-two, .kids-row-three, .kids-row-four, .kids-row-five, .kids-row-six, .kids-row-seven {
+    display: flex;
+    justify-content: space-around;
+}
+
+.km1, .km2, .km3, .km4, .km5, .km6, .km7, .km8, .km9, .km10, .km11, .km12, .km13, .km14 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.km1-left, .km2-left, .km3-left, .km4-left, .km5-left, .km6-left, .km7-left, .km8-left, .km9-left, .km10-left, .km11-left, .km12-left, .km13-left, .km14-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.km1-right, .km2-right, .km3-right, .km4-right, .km5-right, .km6-right, .km7-right, .km8-right, .km9-right, .km10-right, .km11-right, .km12-right, .km13-right, .km14-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .kids-row-one, .kids-row-two, .kids-row-three, .kids-row-four, .kids-row-five, .kids-row-six, .kids-row-seven {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .km1, .km2, .km3, .km4, .km5, .km6, .km7, .km8, .km9, .km10, .km11, .km12, .km13, .km14 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
+
+.sides-row-one, .sides-row-two, .sides-row-three, .sides-row-four, .sides-row-five, .sides-row-six, .sides-row-seven, .sides-row-eight {
+    display: flex;
+    justify-content: space-around;
+}
+
+.so1, .so2, .so3, .so4, .so5, .so6, .so7, .so8, .so9, .so10, .so11, .so12, .so13, .so14, .so15, .so16 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.so1-left, .so2-left, .so3-left, .so4-left, .so5-left, .so6-left, .so7-left, .so8-left, .so9-left, .so10-left, .so11-left, .so12-left, .so13-left, .so14-left, .so15-left, .so16-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.so1-right, .so2-right, .so3-right, .so4-right, .so5-right, .so6-right, .so7-right, .so8-right, .so9-right, .so10-right, .so11-right, .so12-right, .so13-right, .so14-right, .so15-right, .so16-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .sides-row-one, .sides-row-two, .sides-row-three, .sides-row-four, .sides-row-five, .sides-row-six, .sides-row-seven, .sides-row-eight {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .so1, .so2, .so3, .so4, .so5, .so6, .so7, .so8, .so9, .so10, .so11, .so12, .so13, .so14, .so15, .so16 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
+
+.hots-row-one, .hots-row-two, .hots-row-three, .hots-row-four, .hots-row-five, .hots-row-six, .hots-row-seven {
+    display: flex;
+    justify-content: space-around;
+}
+
+.hd1, .hd2, .hd3, .hd4, .hd5, .hd6, .hd7, .hd8, .hd9, .hd10, .hd11, .hd12, .hd13, .hd14 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.hd1-left, .hd2-left, .hd3-left, .hd4-left, .hd5-left, .hd6-left, .hd7-left, .hd8-left, .hd9-left, .hd10-left, .hd11-left, .hd12-left, .hd13-left, .hd14-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.hd1-right, .hd2-right, .hd3-right, .hd4-right, .hd5-right, .hd6-right, .hd7-right, .hd8-right, .hd9-right, .hd10-right, .hd11-right, .hd12-right, .hd13-right, .hd14-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.hd14 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .hots-row-one, .hots-row-two, .hots-row-three, .hots-row-four, .hots-row-five, .hots-row-six, .hots-row-seven {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .hd1, .hd2, .hd3, .hd4, .hd5, .hd6, .hd7, .hd8, .hd9, .hd10, .hd11, .hd12, .hd13, .hd14 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .hd14 {
+        display: none;
+    }
+}
+
+.colds-row-one, .colds-row-two, .colds-row-three, .colds-row-four, .colds-row-five, .colds-row-six, .colds-row-seven, .colds-row-eight {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cd1, .cd2, .cd3, .cd4, .cd5, .cd6, .cd7, .cd8, .cd9, .cd10, .cd11, .cd12, .cd13, .cd14, .cd15, .cd16 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.cd1-left, .cd2-left, .cd3-left, .cd4-left, .cd5-left, .cd6-left, .cd7-left, .cd8-left, .cd9-left, .cd10-left, .cd11-left, .cd12-left, .cd13-left, .cd14-left, .cd15-left, .cd16-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.cd1-right, .cd2-right, .cd3-right, .cd4-right, .cd5-right, .cd6-right, .cd7-right, .cd8-right, .cd9-right, .cd10-right, .cd11-right, .cd12-right, .cd13-right, .cd14-right, .cd15-right, .cd16-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.cd16 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .colds-row-one, .colds-row-two, .colds-row-three, .colds-row-four, .colds-row-five, .colds-row-six, .colds-row-seven, .colds-row-eight {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .cd1, .cd2, .cd3, .cd4, .cd5, .cd6, .cd7, .cd8, .cd9, .cd10, .cd11, .cd12, .cd13, .cd14, .cd15, .cd16 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .cd16 {
+        display: none;
+    }
+}
+
+.fruits-row-one, .fruits-row-two, .fruits-row-three, .fruits-row-four, .fruits-row-five, .fruits-row-six, .fruits-row-seven, .fruits-row-eight, .fruits-row-nine {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ct1, .ct2, .ct3, .ct4, .ct5, .ct6, .ct7, .ct8, .ct9, .ct10, .ct11, .ct12, .ct13, .ct14, .ct15, .ct16, .ct17, .ct18 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.ct1-left, .ct2-left, .ct3-left, .ct4-left, .ct5-left, .ct6-left, .ct7-left, .ct8-left, .ct9-left, .ct10-left, .ct11-left, .ct12-left, .ct13-left, .ct14-left, .ct15-left, .ct16-left, .ct17-left, .ct18-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.ct1-right, .ct2-right, .ct3-right, .ct4-right, .ct5-right, .ct6-right, .ct7-right, .ct8-right, .ct9-right, .ct10-right, .ct11-right, .ct12-right, .ct13-right, .ct14-right, .ct15-right, .ct16-right, .ct17-right, .ct18-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.ct18 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .fruits-row-one, .fruits-row-two, .fruits-row-three, .fruits-row-four, .fruits-row-five, .fruits-row-six, .fruits-row-seven, .fruits-row-eight, .fruits-row-nine {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .ct1, .ct2, .ct3, .ct4, .ct5, .ct6, .ct7, .ct8, .ct9, .ct10, .ct11, .ct12, .ct13, .ct14, .ct15, .ct16, .ct17, .ct18 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .ct18 {
+        display: none;
+    }
+}
+
+.sparklings-row-one, .sparklings-row-two, .sparklings-row-three {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cw1, .cw2, .cw3, .cw4, .cw5, .cw6 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.cw1-left, .cw2-left, .cw3-left, .cw4-left, .cw5-left, .cw6-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.cw1-right, .cw2-right, .cw3-right, .cw4-right, .cw5-right, .cw6-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+.cw6 {
+    visibility: hidden;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .sparklings-row-one, .sparklings-row-two, .sparklings-row-three {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .cw1, .cw2, .cw3, .cw4, .cw5, .cw6 {
+    max-width: 800px;
+    width: 95%;
+    }
+
+    .cw6 {
+        display: none;
+    }
+}
