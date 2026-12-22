@@ -691,3 +691,127 @@ body {
         display: none;
     }
 }
+
+.frenches {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.frenches-title {
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.frenches-row-one, .frenches-row-two {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ft1, .ft2, .ft3, .ft4 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.ft1-left, .ft2-left, .ft3-left, .ft4-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.ft1-right, .ft2-right, .ft3-right, .ft4-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .frenches-row-one, .frenches-row-two {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .ft1, .ft2, .ft3, .ft4 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
+
+.lunches {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    color:#430050;
+}
+
+.lunches-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.lunches-title-subtext {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.lunches-row-one, .lunches-row-two, .lunches-row-three, .lunches-row-four, .lunches-row-five, .lunches-row-six {
+    display: flex;
+    justify-content: space-around;
+}
+
+.ld1, .ld2, .ld3, .ld4, .ld5, .ld6, .ld7, .ld8, .ld9, .ld10, .ld11, .ld12 {
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.ld1-left, .ld2-left, .ld3-left, .ld4-left, .ld5-left, .ld6-left, .ld7-left, .ld8-left, .ld9-left, .ld10-left, .ld11-left, .ld12-left {
+    max-width: 800px;
+    width: 100%;
+}
+
+.ld1-right, .ld2-right, .ld3-right, .ld4-right, .ld5-right, .ld6-right, .ld7-right, .ld8-right, .ld9-right, .ld10-right, .ld11-right, .ld12-right {
+    white-space: nowrap;
+    font-weight: bolder;
+    text-align: right;
+}
+
+@media (min-width: 0px) and (max-width: 800px) {
+    .lunches-row-one, .lunches-row-two, .lunches-row-three, .lunches-row-four, .lunches-row-five, .lunches-row-six {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .ld1, .ld2, .ld3, .ld4, .ld5, .ld6, .ld7, .ld8, .ld9, .ld10, .ld11, .ld12 {
+    max-width: 800px;
+    width: 95%;
+    }
+}
