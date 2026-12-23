@@ -65,14 +65,14 @@ body {
 
 .about-us .about-us-right .about-us-info {
     max-width: 360px;
-    color: #231729;
+    
 }
 
 .about-us .about-us-right .about-us-title {
     font-weight: bolder;
     font-size: 2rem;
     margin-bottom: 6.25rem;
-    color:#231729;
+    
 }
 
 .about-us .about-us-image {
@@ -118,17 +118,17 @@ body {
 }
 
 .occasion {
-    
+    margin-top: 2rem;
     display: flex;
     flex-direction: column;
     text-align: center;
     margin-left: -0.5rem;
     margin-right: -0.5rem;
-    color: #231729;
 }
 
 .occasion .occasion-title {
     align-self: center;
+    margin-bottom: 2rem;
 }
 
 .occasion .occasion-top {
@@ -137,38 +137,42 @@ body {
 }
 
 .occasion .occasion-bottom {
+    margin-top: 2rem;
     display: flex;
     justify-content:space-around;
 }
 
-.occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
+.occasion-top-left-image, .occasion-top-right-image, .occasion-bottom-left-image, .occasion-bottom-right-image {
     flex: 0 1 100%;
     min-width: 0;
     max-width: 450px;
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 4px 10px rgba(59, 19, 84, 0.05);
+    max-width: 450px;
+    height: auto;
+    width: 100%;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    box-sizing: border-box;
 }
 
 .occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
     max-width: 450px;
-    height: auto;
     width: 100%;
+    aspect-ratio: 4/3;
     border-radius: 10px;
 }
 
-.occasion-bottom-left-image img {
-    margin-top: 0.5rem;
-}
-
-.occasion-top-right-image img {
-    margin-top: -0.5rem;
-}
-
 @media (min-width: 0px) and (max-width: 800px) {
-    .occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
-    max-width: 800px;
-    }
-
-    .occasion-top-left-image img, .occasion-top-right-image img, .occasion-bottom-left-image img, .occasion-bottom-right-image img {
-    max-width: 800px;
+    .occasion-top-left-image, .occasion-top-right-image, .occasion-bottom-left-image, .occasion-bottom-right-image {
+    max-width: 100%;
     }
 
     .occasion-top, .occasion-bottom {
@@ -182,16 +186,35 @@ body {
     align-items: center;
 }
 
+.view-menu a {
+    text-decoration: none;
+    color:#430050
+}
+
 .view-menu .view-menu-title {
     margin-bottom: 2.5rem;
     margin-top: 0.5rem;
+    font-size: 3rem;
+    text-align: center;
 }
 
-.view-menu .view-menu-button button {
-    padding-left: 5rem;
-    padding-right: 5rem;
-    padding-top: 1.85rem;
-    padding-bottom: 1.85rem;
+.view-menu .view-menu-button {
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid rgba(59, 19, 84, 0.12);
+    box-shadow: 0 8px 15px rgba(59, 19, 84, 0.05);
+    width: 350px;
+    height: 150px;
+    border-radius: 10px;
+    display: flex;
+    font-size: 4rem;
+    font-weight: bolder;
+    justify-content: center;
+    align-items: center;
+}
+
+.view-menu-button:hover {
+    background-color: #d8d8d8;
 }
 
 .bottom {
