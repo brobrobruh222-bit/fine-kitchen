@@ -172,11 +172,14 @@ body {
 
 @media (min-width: 0px) and (max-width: 800px) {
     .occasion-top-left-image, .occasion-top-right-image, .occasion-bottom-left-image, .occasion-bottom-right-image {
-    max-width: 100%;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
     }
 
     .occasion-top, .occasion-bottom {
         flex-direction: column;
+        align-items: center;
     }
 }
 
